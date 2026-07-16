@@ -20,10 +20,15 @@
 ### Backend
 - Python
 - Django
+- Java
+- spring
+- Springboot 
+- Hibernate
 
 ### Database
 - MySQL
 - SQL
+- Oracle
 
 ### Tools & Platforms
 - Git
@@ -33,17 +38,85 @@
 ---
 
 ## 📌 Projects
+# 🍽️ Feasto
 
-### 🍔 Food Ordering Website
-A responsive food ordering web application with authentication and cart functionality.
+A full-stack food delivery web application built with **Python Django** that provides a seamless online food ordering experience. 
+Users can browse restaurants, explore menus, add items to their cart, and place orders through an intuitive and responsive interface.
 
-### 💳 Razorpay Payment Integration
-Integrated Razorpay payment gateway for secure online payments in Django projects.
+## 🚀 Features
 
-### 🛒 Restaurant Management System
-CRUD-based restaurant management project using Django and MySQL.
+- 🔐 Secure user authentication
+- 🍕 Browse restaurants and food menus
+- 🛒 Add, update, and remove items from cart
+- 📦 Place and manage food orders
+- 📱 Responsive design for desktop and mobile
+- 🎨 Clean and user-friendly interface
+- ⚡ Built using Django's MVC architecture
+
+## 🎯 Key Highlights
+
+- Developed a scalable backend using Django.
+- Designed responsive UI for improved user experience.
+- Implemented secure authentication and order management.
+- Organized project following clean coding practices.
 
 ---
+
+⭐ If you like this project, don't forget to star the repository!
+
+---
+# 📊 Sales Savvy
+
+Sales Savvy is a full-stack sales management application developed using **Java Spring Boot**. 
+It streamlines customer, product, and sales management while providing secure REST APIs for efficient business operations.
+
+## 🚀 Features
+
+- 👥 Customer Management
+- 📦 Product Management
+- 💰 Sales Tracking
+- 🧾 Order Processing
+- 🔐 Secure REST APIs
+- 🗄️ Database Integration
+- 📈 Scalable backend architecture
+
+## 🎯 Key Highlights
+
+- Developed RESTful APIs using Spring Boot.
+- Implemented CRUD operations with MySQL.
+- Designed scalable backend architecture.
+- Applied layered architecture and clean coding principles.
+- Built for efficient sales and inventory management.
+
+---
+
+⭐ If you like this project, consider giving it a star!
+
+---
+# ✅ TaskMan
+
+TaskMan is a modern task management application built with **React** that helps users organize daily activities efficiently. It offers a clean interface with real-time task updates and responsive design.
+
+## 🚀 Features
+
+- ➕ Add new tasks
+- ✏️ Edit existing tasks
+- ✅ Mark tasks as completed
+- 🗑️ Delete tasks
+- 📱 Fully responsive layout
+- ⚡ Fast and interactive user experience
+- 🎨 Clean and modern UI
+
+## 🎯 Key Highlights
+
+- Built using reusable React components.
+- Implemented React Hooks for state management.
+- Responsive design optimized for all devices.
+- Clean and maintainable project structure.
+
+---
+
+⭐ If you found this project useful, please give it a star!
 
 ## 📊 GitHub Stats
 
